@@ -244,6 +244,7 @@ window.SITE = {
         ['크레딧 표기', '', '냥랄'],
       ],
       name: '나나바',
+      oto: '', // 원음설정 표기 안 함
       en: 'Nanaba',
       subname: 'Nanaba',
       hashtag: 'UTAU_Nanaba',
