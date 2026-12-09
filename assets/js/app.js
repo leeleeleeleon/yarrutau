@@ -132,7 +132,7 @@
       <footer class="footer">
         ${current ? '' : `<div class="footer-mark"><img src="assets/img/logo.webp" alt=""><span>YARRUTAU OFFICIAL</span></div>`}
         <div class="contact"><h2>연락</h2>${items.join('') || '<p>연락처 준비 중</p>'}</div>
-        ${otoCredit ? `<p class="credit">원음설정(oto) · ${esc(otoCredit)}</p>` : ''}
+        ${otoCredit && !(current && 'oto' in current && !current.oto) ? `<p class="credit">원음설정(oto) · ${esc(otoCredit)}</p>` : ''}
       </footer>`;
   }
 
